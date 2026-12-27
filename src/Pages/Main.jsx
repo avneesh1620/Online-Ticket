@@ -1,7 +1,6 @@
 
 import React from 'react'
 import Navbar from '../Components/Navbar'
-import Train from '../assets/train.gif'
 import Footer from "../Components/Footer"
 
 const Main = () => {

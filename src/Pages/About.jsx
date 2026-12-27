@@ -1,7 +1,6 @@
 
 import React from 'react'
 import Navbar from '../Components/Navbar'
-import Train from '../assets/train.gif'
 import Story1 from '../assets/Story1.jpg'
 import Story2 from '../assets/Story2.jpg'
 import Footer from '../Components/Footer'
