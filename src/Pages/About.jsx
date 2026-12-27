@@ -12,7 +12,7 @@ const About = () => {
             {/* Hero Section */}
             <section>
                 <div
-                    style={{ backgroundImage: `url(${Train})` }}
+                    style={{ backgroundImage: `url("https://images.unsplash.com/photo-1583065689608-42b2a025a124?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D")` }}
                     className='w-full min-h-[600px] h-screen bg-center bg-cover bg-no-repeat'
                 >
                     <Navbar />
